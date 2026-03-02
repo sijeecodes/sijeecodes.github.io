@@ -1,0 +1,198 @@
+@use 'partials/variables' as v;
+@use 'partials/mixins' as m;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================ */
+/* Design System CSS Custom Properties          */
+/* ============================================ */
+:root {
+  --color-primary: #{v.$primary};
+  --color-accent: #{v.$accent};
+  --color-accent2: #{v.$accent2};
+  --color-muted: #{v.$muted};
+  --color-bg: #{v.$bg};
+  --primary: #4a48b6;
+  --accent: #5bc0eb;
+  --bg: #f5f6f8;
+  --muted: #6b7280;
+}
+
+.bg {
+  background: linear-gradient(0deg, var(--color-bg) 0%, var(--bg) 80%);
+}
+
+header {
+  border-color: var(--color-primary);
+}
+
+/* Primary brand color */
+.text-primary { color: var(--primary); }
+.bg-primary { background-color: var(--primary); }
+.hover\:bg-primary-dark:hover { background-color: #3d3a95; }
+
+/* Accent color */
+.text-accent { color: var(--accent); }
+.bg-accent { background-color: var(--accent); }
+
+/* Muted text */
+.text-muted { color: var(--muted); }
+
+/* Hero gradient */
+.bg-gradient-hero {
+  background: linear-gradient(135deg, var(--color-bg) 0%, var(--bg) 90%);
+}
+
+/* ============================================ */
+/* Custom Sass-based components                */
+/* ============================================ */
+
+.project-card-link {
+  @extend %image-base;
+  width: 120px;
+  height: 120px;
+  margin: 0 v.$s3 0 0;
+
+  img {
+    object-fit: cover;
+  }
+}
+
+.tag {
+  background: var(--color-accent2);
+  color: #fff;
+  border-radius: 9999px;
+  padding: v.$s1 v.$s3;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-top: -3px;
+}
+
+/* Timeline - custom component with Sass features */
+.timeline {
+  position: relative;
+  padding: v.$s1 0;
+  
+  // Nesting example: before pseudo-element
+  &::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--color-primary);
+  }
+}
+
+.timeline-item {
+  @extend %card-base;
+  position: relative;
+  margin-left: 62px;
+  
+  // Nesting with & - pseudo-element for timeline dot
+  &::before {
+    content: '';
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    border: 3px solid white;
+    left: -47px;
+    top: v.$s4;
+    box-shadow: 0 0 0 3px var(--color-primary);
+  }
+  
+  // Nested selectors for timeline content
+  h4 {
+    margin: 0;
+    color: #0b1220;
+    font-size: 1.1rem;
+    font-weight: 500
+  }
+  
+  .date {
+    color: var(--color-accent);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: v.$s2;
+  }
+  
+  .org {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  
+  p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+
+}
+
+.sub-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0b1220;
+  padding: v.$s2 0 0.1rem 0;
+}
+
+.timeline-link {
+  @extend %image-base;
+}
+
+/* Project card - custom styling with @extend */
+.project-card {
+  @extend %card-base;
+  
+  h3 {
+    margin: 0 0 v.$s2 0;
+    color: #0b1220;
+    
+    a {
+      color: var(--color-primary);
+      text-decoration: none;
+      
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+  
+  p {
+    margin: 0 0 v.$s3 0;
+    color: var(--color-muted);
+  }
+}
+
+/* Responsive overrides for Tailwind */
+@include m.respond('md') {
+  .project-card-link {
+    margin: 0 v.$s3 v.$s3 0;
+  }
+
+  .timeline-item {
+    margin-left: 62px;
+    padding-left: v.$s3;
+  }
+}
+
+@include m.respond('sm') {
+  .timeline-link {
+    margin: v.$s3 0 0 0;
+  }
+}
+
