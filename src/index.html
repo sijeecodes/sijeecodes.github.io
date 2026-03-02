@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simon Jee — Portfolio</title>
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body class="bg text-slate-900">
+  <div class="max-w-5xl mx-auto px-6 py-8">
+    <!-- Header -->
+    <header class="flex items-center justify-between gap-6 pb-3 mb-5 border-b">
+      <div class="font-bold text-xl text-primary">Simon Jee</div>
+      <nav class="flex gap-6">
+        <a href="#webdev" class="text-gray-600 font-semibold hover:text-primary transition">Web Dev</a>
+        <a href="#gamedesign" class="text-gray-600 font-semibold hover:text-primary transition">Game Design</a>
+        <a href="https://www.linkedin.com/in/simonjee/" target="_blank" rel="noopener" class="text-gray-600 hover:text-primary transition"><img class="icon" src="images/linkedin-50.png" />LinkedIn</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-5">
+      <div class="sm:col-span-2">
+        <section class="bg-gradient-hero rounded-2xl p-6 sm:p-6 mb-10">
+          <h1 class="text-4xl sm:text-5xl font-bold text-primary mb-2">Simon Jee</h1>
+          <p class="text-lg text-gray-600 font-semibold">Full Stack Web Developer &amp; Senior Game Designer</p>
+          <p class="text-lg text-gray-600 mb-6">- building polished interactive experiences.</p>
+        </section>
+      </div>
+      <div>
+        <aside class="bg-white rounded-lg p-6 shadow-sm sticky top-6">
+          <h4 class="font-semibold text-slate-900 mb-4">Contact</h4>
+          <div class="text-sm text-gray-600 space-y-3">
+            <p><img class="icon" src="images/linkedin-50.png" /> LinkedIn: <a href="https://www.linkedin.com/in/simonjee/" target="_blank" rel="noopener" class="text-primary hover:underline">linkedin.com/in/simonjee/</a></p>
+            <p><img class="icon" src="images/github.png" /> GitHub: <a href="https://github.com/sijeecodes" target="_blank" rel="noopener" class="text-primary hover:underline">github.com/sijeecodes</a></p>
+            <p><img class="icon" src="images/email.png" /> Email: <a href="mailto:sijeecodes@gmail.com" target="_blank" rel="noopener" class="text-primary hover:underline">sijeecodes@gmail.com</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <main>
+      <!-- Web Development Section -->
+      <section id="webdev" class="mb-16">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 mb-8">
+          <h2 class="text-4xl font-bold text-primary">Web Development</h2>
+          <div class="text-gray-600 text-sm font-semibold sm:text-base">Repository linked Projects</div>
+        </div>
+
+        <div class="bg-white rounded-lg p-6 shadow-sm mb-6">
+          <h3 class="text-xl font-semibold text-slate-900 mb-4">About</h3>
+          <p class="text-gray-600 mb-2">
+            I am currently studying Web Development at BCIT, building projects in JavaScript, React and .NET. I have a strong foundation in HTML/CSS and am passionate about creating polished, user-friendly web applications.
+          </p>
+          <p class="text-gray-600 mb-2">
+            I am studied JavaScript and React through personal projects and coursework, and have experience with SQL/SQLite, ERD, C# and ASP.NET Core. 
+          </p>
+          <p class="text-gray-600 mb-7">
+            I have basic background in Typescript, React, Angular, Vue, Tailwind, Sass and am expanding my skills into Cloud, Node.js, Mobile Development. I enjoy applying my problem-solving skills and creativity to web development projects.
+          </p>
+          <h4 class="font-semibold text-slate-900 mb-4">Skills</h4>
+          <div class="flex gap-2 flex-wrap">
+            <span class="tag">JavaScript</span>
+            <span class="tag">C#</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Tailwind</span>
+            <span class="tag">Sass</span>
+            <span class="tag">ASP.NET Core</span>
+            <span class="tag">MVC</span>
+            <span class="tag">SQL</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Azure</span>
+            <span class="tag">AWS</span>
+            <span class="tag">React</span>
+            <span class="tag">Redux</span>
+            <span class="tag">Angular</span>
+            <span class="tag">Typescript</span>
+            <span class="tag">Vue</span>
+            <span class="tag">ERD</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Visual Studio</span>
+            <span class="tag">VS Code</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- Project Card: StarFlight -->
+          <article class="block md:flex project-card">
+            <div class="flex-none project-card-link"><img src="images/starflight2.gif" alt="StarFlight2 gameplay" /></div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2 text-primary"><a href="https://github.com/sijeecodes/starflight2" target="_blank" rel="noopener" class="text-primary hover:underline">Javascript Game Project: StarFlight</a></h3>
+              <p class="text-gray-600 text-sm mb-4">A retro-style data-driven 3D shooter built with Javascript and Three.js. <a href="https://starflight2.vercel.app/" target="_blank" rel="noopener" class="text-primary hover:underline">&lt;Playable Link&gt;</a></p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">JavaScript</span>
+                <span class="tag">Three.js</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card: React A02 -->
+          <article class="block md:flex project-card">
+            <div class="flex-none project-card-link"><img src="images/react_a02.png" alt="React project: Weather App Screenshot" /></div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2 text-primary"><a href="https://github.com/sijeecodes/BCIT_React_A02" target="_blank" rel="noopener" class="text-primary hover:underline">React Project: Weather App </a></h3>
+              <p class="text-gray-600 text-sm mb-4">React-based single page app demonstrating api usage, component architecture and state management.</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">Javascript</span>
+                <span class="tag">React</span>
+                <span class="tag">Hooks</span>
+                <span class="tag">API</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card: DeckMaster -->
+          <article class="block md:flex project-card">
+            <div class="flex-none project-card-link"><img src="images/deckmaster.png" alt="Deckmaster Screenshot" /></div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2 text-primary"><a href="https://github.com/BCITSimonJee/DeckMaster" target="_blank" rel="noopener" class="text-primary hover:underline">.NET Project: DeckMaster</a></h3>
+              <p class="text-gray-600 text-sm mb-4">Card shopping mall built in C# with ASP.NET Core(MVC), Paypal.</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">C#</span>
+                <span class="tag">ASP.NET Core</span>
+                <span class="tag">MVC</span>
+                <span class="tag">SQLite</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card: HTML/CSS -->
+          <article class="block md:flex project-card">
+            <div class="flex-none project-card-link"><img src="images/YNG_Desktop.gif" alt="HTML & CSS Project" /></div>
+            <div>
+              <h3 class="text-lg font-semibold mb-2 text-primary"><a href="https://github.com/sijeecodes/BCIT_HTMLnCSS_Assignment" target="_blank" rel="noopener" class="text-primary hover:underline">HTML &amp; CSS Project</a></h3>
+              <p class="text-gray-600 text-sm mb-4">Responsive layouts, semantic markup, and polished UI components using vanilla CSS.</p>
+              <div class="flex gap-2 flex-wrap">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Game Design Section -->
+      <section id="gamedesign" class="mb-16">
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 mb-8">
+          <h2 class="text-4xl font-bold text-primary">Game Design</h2>
+          <div class="text-gray-600 text-sm font-semibold sm:text-base">Combat / Balance / System Design</div>
+        </div>
+
+        <!-- About + Contact in 2-column layout -->
+        <div class="bg-white rounded-lg p-6 shadow-sm">
+          <h3 class="text-xl font-semibold text-slate-900 mb-4">About</h3>
+          <p class="text-gray-600 mb-2">
+            I am a Senior Game Designer with 11+ years of AAA game development experience, mostly in combat, balance and systems in online games.
+          </p>
+          <p class="text-gray-600 mb-2">
+            I worked in live-service iteration(AION), mid-development(Throne and Liberty) and prototyping through three projects at NCSOFT - one of Korea’s largest AAA studios, known for Lineage, Blade & Soul, GuildWars(ArenaNet). 
+          </p>
+          <p class="text-gray-600 mb-7">
+            I owned core PC/combat systems, designed new or refined classes, and led PvP / PvE balance for millions of players. I also have guided multiple testers, juniors and seniors along the way. See more on my
+            <a href="https://www.linkedin.com/in/simonjee/" target="_blank" rel="noopener" class="text-primary hover:underline">LinkedIn</a>.
+          </p>
+          <h4 class="font-semibold text-slate-900 mb-2">Skills</h4>
+          <ul class="text-gray-600 text-sm space-y-1">
+            <li>• Combat Design</li>
+            <li>• Combat Balance Design</li>
+            <li>• Combat System Design</li>
+            <li>• Numeric Balance Design - PC/NPC/Item stats</li>
+          </ul>
+        </div>
+
+        <!-- Professional Game Design Experience -->
+        <h3 class="text-2xl font-bold text-slate-900 mb-6 mt-8">Professional Game Design Experience</h3>
+
+        <div class="timeline space-y-4">
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <h4>Aion Remake - Lead Combat, PC System Designer</h4>
+            <div class="org">NCSOFT</div>
+            <div class="date">June 2020 – April 2022</div>
+            <p class="sub-title">Led Combat and PC System Design</p>
+            <p>• Led Combat and PC System Design during early prototyping and establishing foundations for team scale-up</p>
+            <p>• Design and tune 5 classes for prototype</p>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <h4>Project Startup - Senior Game Combat, NPC AI Designer</h4>
+            <div class="org">NCSOFT</div>
+            <div class="date">January 2020 – May 2020</div>
+            <p class="sub-title">Combat Design Assist</p>
+            <p>• NPC Development Research (Basics of Blueprint / Behaviour Tree)</p>
+            <p>• Scouted by Director during parental leave. The Startup advanced to “Aion Remake”</p>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="block sm:flex timeline-item">
+            <div>
+              <h4>Throne and Liberty - Senior Game System, Combat Contents Designer</h4>
+              <div class="org">NCSOFT</div>
+              <div class="date">April 2017 – January 2018</div>
+              <p class="sub-title">PC Skill, Combat System Design</p>
+              <p>• Design skills for Knight</p>
+              <p>• 1 Junior Mentoring</p>
+              <p>• Was scouted by Lead Designer (currently “Aion 2” Director) before parental leave</p>
+            </div>
+            <a href="https://www.playthroneandliberty.com/en-us/" class="flex-none timeline-link sm:ml-auto" target="_blank" rel="noopener"><img src="images/throneLiberty.png" alt="Throne and Liberty" /></a>
+          </div>
+
+          <!-- Timeline Item 4 -->
+          <div class="block sm:flex timeline-item">
+            <div>
+              <h4>Aion - Senior Game System, Combat, Balance Designer</h4>
+              <div class="org">NCSOFT</div>
+              <div class="date">April 2013 – April 2017</div>
+              <p class="sub-title">Led PC Skill Design </p>
+              <p>• Skill Designs for Gladiator / Templar / Ranger / Assassin / Spirit-master / Sorcerer / Cleric / Chanter / Gunslinger / Bard in ver. 4.5</p>
+              <p>• Design new class "Aethertech"</p>
+              <p>• Design class "Cleric" and "Bard" in ver. 4.8 (Class Renewal)</p>
+              <p>• Mentor 2 Juniors, 1 Senior for Class Renewals in ver. 4.8</p>
+
+              <p class="sub-title">Led Numeric Game Balance Design</p>
+              <p>• Design and Balance statistics for skills, PC, items, BM, NPC & monsters</p>
+              <p>• Calculate & analyze test results to estimate the influence of each stat. This was used to build "Combat Point" system (released in middle of ver. 5.3)</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=BvakMBrvhG8" class="flex-none timeline-link sm:ml-auto" target="_blank" rel="noopener"><img src="images/aethertech.gif" alt="Aion 4.5 Aethertech" /></a>
+          </div>
+
+          <!-- Timeline Item 5 -->
+          <div class="block sm:flex timeline-item">
+            <div>
+              <h4>Aion - Senior Game System, Combat, Balance Designer</h4>
+              <div class="org">NCSOFT</div>
+              <div class="date">April 2011 – March 2013</div>
+              <p class="sub-title">Led PC Skill Design</p>
+              <p>• Design all skills for Gladiator / Templar / Ranger / Assassin / Spirit-master / Sorcerer / Cleric / Chanter</p>
+              <p>• Design a new class "Gunslinger"</p>
+              <p>• PVP and PVE balancing for 10 PC Classes</p>
+              <p>• 5 Testers Management</p>
+
+              <p class="sub-title">System Design</p>
+              <p>• Own System & UI Design for "Rookie-server"</p>
+              <p>• Own Combat System Designs for new skill types.</p>
+            </div>
+            <a href="https://www.youtube.com/watch?v=2xKWhumut0Y" class="flex-none timeline-link sm:ml-auto" target="_blank" rel="noopener"><img src="images/gunslinger.gif" alt="Aion 4.0 Gunslinger" /></a>
+          </div>
+
+          <!-- Timeline Item 6 -->
+          <div class="block sm:flex timeline-item">
+            <div>
+              <h4>Aion - Junior Game UI, System, Combat Designer</h4>
+              <div class="org">NCSOFT</div>
+              <div class="date">March 2009 – March 2011</div>
+              <p class="sub-title">Owned UI system Design</p>
+              <p>• Design UI templates & UI systems for most of the new systems</p>
+              <p>• New map UI Design => Other games followed this format</p>
+
+              <p class="sub-title">System Design</p>
+              <p>• Designed “<Recruit Party>”, “<Apply Party>”, “<Invite to Party>” Links which many games (even WOW) implemented after</p>
+              <p>• "Find Party" system & UI</p>
+
+              <p class="sub-title">PC Skill design and balancing assistant</p>
+              <p>• Assist ideas for new PC skills</p>
+              <p>• Assist balancing of PVP & PVE between 8 PC classes</p>
+            </div>
+            <a href="https://aiononline.plaync.com/" class="flex-none timeline-link sm:ml-auto" target="_blank" rel="noopener"><img src="images/aion.png" alt="Aion: Tower of Eternity" /></a>
+          </div>
+        </div>
+
+        <!--Education & Awards -->
+        <h3 class="text-2xl font-bold text-slate-900 mb-6 mt-12">Education &amp; Awards</h3>
+
+        <div class="timeline space-y-4">
+          <!--Education & Awards -->
+          <div class="timeline-item">
+            <h4>BCIT Software Systems Developer Program</h4>
+            <div class="org">British Columbia Institute of Technology</div>
+            <div class="date">September 2025 – May 2026</div>
+            <p>JavaScript Web-development Bootcamp</p>
+          </div>
+          
+          <!--Education & Awards -->
+          <div class="timeline-item">
+            <h4>Vanilla Coding</h4>
+            <div class="org">Vanilla Coding</div>
+            <div class="date">2nd-half 2019</div>
+            <p>JavaScript Web-development Bootcamp</p>
+          </div>
+
+          <!--Education & Awards -->
+          <div class="timeline-item">
+            <h4>Korean 2008 3rd Indie Game Contest - Gold Prize</h4>
+            <div class="org">Korean Government</div>
+            <div class="date">Fall 2008</div>
+            <p>Project Manager, Game Design, 2D Art, 3D Art Modelling & Animation</p>
+          </div>
+
+          <!--Education & Awards -->
+          <div class="timeline-item">
+            <h4>Microsoft Korea XNA Game Contest - Gold Prize</h4>
+            <div class="org">Microsoft Korea</div>
+            <div class="date">Fall 2008</div>
+            <p>Project Manager, Game Design, 2D Art, 3D Art Modelling & Animation</p>
+          </div>
+
+          <!--Education & Awards -->
+          <div class="timeline-item">
+            <h4>Division of Media, Game & Interactive Media Design Bachelor’s Degree</h4>
+            <div class="org">Ajou University (South Korea)</div>
+            <div class="date">Spring 2009</div>
+            <p>Computer Science, Game Programming, Game Development, Computer Graphics, Modelling, UV, Rigging, Animation, Sound Production, Movie Production, VFX</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center text-gray-600 text-sm border-t border-gray-200 pt-8 mt-16">
+      <p>© 2026 Simon Jee — Portfolio • <a href="https://github.com/sijeecodes" target="_blank" rel="noopener" class="text-primary hover:underline">GitHub</a> • <a href="https://www.linkedin.com/in/simonjee/" target="_blank" rel="noopener" class="text-primary hover:underline">LinkedIn</a></p>
+    </footer>
+  </div>
+</body>
+</html>
